@@ -27,18 +27,21 @@
 <main>
     <h1>Privacy Policy for PromptAI</h1>
     <p class="muted">Effective date: December 5, 2026</p>
-    <p class="muted">Application version: 1.0.0</p>
+    <p class="muted">Application version: 1.0.0 (Ads-enabled integration build)</p>
 
     <section>
         <h2>1. Introduction</h2>
         <p>
-            PromptAI is a locally operated prompt-building application
-            developed by J&amp;A Digital Labs. This Privacy Policy explains
-            how the current version of the application handles information.
+            PromptAI is a prompt-building application developed by
+            J&amp;A Digital Labs. This Privacy Policy explains how the
+            application and its integrated advertising services handle
+            information.
         </p>
         <p>
-            The application does not require users to create an account.
-            Its prompt-building features operate locally on the device.
+            PromptAI does not require users to create an account.
+            Prompt creation, customization, copying and saving are
+            designed to work without requiring users to watch or interact
+            with an advertisement.
         </p>
     </section>
 
@@ -58,9 +61,11 @@
             </li>
         </ul>
         <p>
-            This information is used to provide prompt creation,
-            customization, saving, searching and related application
-            features.
+            This information supports prompt creation, customization,
+            saving, searching and related application features.
+            Locally stored prompt content remains on the device unless
+            the user chooses to export or share it through another app
+            or service.
         </p>
     </section>
 
@@ -72,38 +77,144 @@
             so it can display the image within the application.
         </p>
         <p>
-            The current version does not upload reference images to a
-            PromptAI server or perform automated AI image recognition.
+            PromptAI does not intentionally send selected reference image
+            content to its advertising providers or to a PromptAI-operated
+            application server. The current prompt-building feature does
+            not perform automated AI image recognition.
+        </p>
+        <p>
             The original image remains under the control of the storage
             location or document provider selected by the user.
         </p>
     </section>
 
     <section>
-        <h2>4. Data Collection and Sharing</h2>
+        <h2>4. Advertising Services and SDKs</h2>
         <p>
-            In version 1.0.0, PromptAI is designed to process prompt
-            content locally. The application does not send saved prompts
-            or reference images to a PromptAI backend server.
+            PromptAI includes the Google Mobile Ads SDK for displaying
+            advertisements and the Google User Messaging Platform (UMP)
+            SDK for managing applicable advertising consent and privacy
+            choices.
         </p>
         <p>
-            This release does not include advertising or analytics SDKs.
-            The developer does not receive prompt-library content through
-            an application backend.
+            The application also includes the Meta Audience Network
+            Android SDK and its Google Mobile Ads mediation adapter.
+            Meta advertising demand is subject to the relevant account,
+            placement, mediation and privacy configuration. Inclusion
+            of the SDK does not by itself mean that Meta advertisements
+            are currently being served.
         </p>
         <p>
-            When a user copies text, the selected text is placed on the
-            device clipboard. Clipboard access and retention are governed
-            by Android and the device's clipboard functionality.
+            Advertising placements may appear in suitable areas such as
+            the Home and Explore screens. Advertising is not required
+            to create, copy or save prompts.
+        </p>
+        <p>
+            Advertising providers may process information for ad
+            delivery, ad measurement, frequency management, analytics,
+            fraud prevention, security and diagnostics. The information
+            processed depends on the provider, its SDK, the advertising
+            configuration and the user's applicable privacy choices.
         </p>
     </section>
 
     <section>
-        <h2>5. User-Initiated Backup and Export</h2>
+        <h2>5. Advertising Data Collection and Sharing</h2>
+        <p>
+            According to Google's published disclosure for the Google
+            Mobile Ads SDK, the SDK may automatically collect and share
+            the following information:
+        </p>
+        <ul>
+            <li>
+                IP address, which may be used to estimate a device's
+                general location.
+            </li>
+            <li>
+                Advertising-related product interactions, such as app
+                launches, taps and video views.
+            </li>
+            <li>
+                Diagnostic information, such as crash logs, app launch
+                time, hang rate and energy usage.
+            </li>
+            <li>
+                Device and account identifiers, such as the Android
+                advertising ID, app set ID and, where applicable,
+                other identifiers related to signed-in accounts.
+            </li>
+        </ul>
+        <p>
+            Google states that data collected by its Google Mobile Ads
+            SDK is encrypted in transit using Transport Layer Security
+            (TLS). Advertising ID availability and processing may depend
+            on Android settings and applicable SDK features.
+        </p>
+        <p>
+            The Meta Audience Network SDK may also process information
+            under Meta's applicable service terms and privacy practices.
+            Users can review Meta's privacy policy for information about
+            its handling of data.
+        </p>
+        <p>
+            PromptAI does not intentionally include prompt text, saved
+            prompt-library content or selected reference image contents
+            as advertising request data. Advertising providers may
+            independently process technical and advertising-related
+            information as described in their own documentation.
+        </p>
+        <p>
+            J&amp;A Digital Labs does not operate a PromptAI account
+            backend for collecting saved prompt libraries. The developer
+            may receive advertising performance or reporting information
+            through the relevant advertising service dashboards.
+        </p>
+        <p>
+            Google advertising data disclosure:
+            <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">
+                Google Mobile Ads SDK data disclosure
+            </a>.
+        </p>
+        <p>
+            Meta privacy policy:
+            <a href="https://www.facebook.com/privacy/policy/">
+                Meta Privacy Policy
+            </a>.
+        </p>
+    </section>
+
+    <section>
+        <h2>6. Consent and Privacy Choices</h2>
+        <p>
+            PromptAI uses Google's User Messaging Platform to request
+            consent information and display a consent form when one is
+            required by the applicable configuration and region.
+            Advertising requests are subject to the UMP consent
+            eligibility check implemented by the application.
+        </p>
+        <p>
+            Where required by the UMP configuration, users may access
+            a Privacy Choices option within the application to review
+            or update available privacy choices.
+        </p>
+        <p>
+            Advertising consent requirements and available choices may
+            differ by location and applicable law. Mediation providers
+            may require additional partner-specific consent settings.
+        </p>
+        <p>
+            Users can also review or reset their Android advertising ID
+            through the privacy or advertising settings provided by
+            their Android device, where available.
+        </p>
+    </section>
+
+    <section>
+        <h2>7. User-Initiated Backup and Export</h2>
         <p>
             PromptAI provides user-initiated JSON backup and restore
-            features and prompt text export. These actions use the Android
-            document picker.
+            features and prompt text export. These actions use the
+            Android document picker.
         </p>
         <p>
             Users choose the destination or source. If a user selects a
@@ -117,11 +228,11 @@
     </section>
 
     <section>
-        <h2>6. Data Retention and Deletion</h2>
+        <h2>8. Data Retention and Deletion</h2>
         <p>
-            Information stored by PromptAI remains in the application's
-            local storage until the user deletes it, clears the
-            application's storage, or uninstalls the application.
+            Information stored locally by PromptAI remains in the
+            application's storage until the user deletes it, clears the
+            application's storage or uninstalls the application.
         </p>
         <p>
             Users can remove saved content and reference image selections
@@ -130,56 +241,67 @@
             from the location where they were saved.
         </p>
         <p>
-            PromptAI version 1.0.0 does not provide user accounts and
-            therefore does not maintain account profiles or server-side
-            account records.
+            PromptAI does not maintain user accounts or a developer-
+            operated account database. Information collected by Google
+            or Meta through their advertising services is subject to
+            the respective provider's retention, deletion and privacy
+            practices.
         </p>
     </section>
 
     <section>
-        <h2>7. Security</h2>
+        <h2>9. Security</h2>
         <p>
             Application data is stored using Android application storage
-            and platform document-access mechanisms. The application does
-            not claim that exported files or user-selected storage
-            locations are encrypted by PromptAI.
+            and platform document-access mechanisms. PromptAI does not
+            claim that exported files or user-selected storage locations
+            are encrypted by PromptAI.
         </p>
         <p>
-            Users should protect their devices and any exported backup
-            files with appropriate device and storage security settings.
+            Google states that information collected by the Google
+            Mobile Ads SDK is encrypted in transit using TLS. Users
+            should protect their devices and exported backup files
+            with appropriate device and storage security settings.
         </p>
     </section>
 
     <section>
-        <h2>8. Children's Privacy</h2>
+        <h2>10. Children's Privacy</h2>
         <p>
             PromptAI does not knowingly collect personal information
-            from children through a developer-operated server. The
-            application does not require account registration.
+            directly from children through a developer-operated
+            application server. The application does not require
+            account registration.
+        </p>
+        <p>
+            Advertising SDKs are third-party services and their use
+            must also follow applicable age, consent, advertising and
+            Google Play requirements. The app's target-audience and
+            advertising configuration must be reviewed before release.
         </p>
     </section>
 
     <section>
-        <h2>9. Changes to This Policy</h2>
+        <h2>11. Changes to This Policy</h2>
         <p>
-            This Privacy Policy may be updated when application features
-            or data practices change. The latest version should be made
-            available through the application and its official store
-            listing.
+            This Privacy Policy may be updated when application features,
+            advertising providers or data practices change. The latest
+            version should be made available through the application
+            and its official store listing.
         </p>
     </section>
 
     <section>
-        <h2>10. Contact</h2>
-        <p>
-            Developer: J&amp;A Digital Labs
-        </p>
-        <p>
-            Application: PromptAI
-        </p>
+        <h2>12. Contact</h2>
+        <p>Developer: J&amp;A Digital Labs</p>
+        <p>Application: PromptAI</p>
         <p>
             Privacy contact:
-            <strong><a href="mailto:jadigitallabs@gmail.com">jadigitallabs@gmail.com</a></strong>
+            <strong>
+                <a href="mailto:jadigitallabs@gmail.com">
+                    jadigitallabs@gmail.com
+                </a>
+            </strong>
         </p>
     </section>
 </main>
